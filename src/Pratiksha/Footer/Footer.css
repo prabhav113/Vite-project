@@ -1,0 +1,21 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.cta-section{display:flex;gap:32px;align-items:center;justify-content:center;background:#dcdcdc;padding:40px 60px}
+.cta-left h2{margin:0;font-size:22px}
+.cta-divider{width:1px;height:80px;background:#000}
+.cta-right .cta-buttons{display:flex;gap:18px;margin-bottom:10px}
+.footer-main{background:#000;color:#fff;display:flex;gap:30px;justify-content:space-around;padding:48px 60px}
+.footer-column{flex:1;text-align:left}
+.footer-divider{width:1px;background:var(--orange);height:120px}
+.footer-column h3{color:var(--orange);margin:0 0 8px}
+.footer-column ul{list-style:none;padding:0}
+.footer-column ul li{color:#d1d1d1;margin-bottom:8px}
+.rera{color:#aaa;margin-top:8px}
+@media(max-width:900px){
+  .cta-section{flex-direction:column;text-align:center;padding:28px}
+  .footer-main{flex-direction:column;gap:18px;padding:28px}
+}
+
+
+

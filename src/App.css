@@ -1,0 +1,10 @@
+
+:root{
+  --orange:#f58220;
+  --black:#000;
+  --muted:#f9f9f9;
+  --text:#222;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Poppins',sans-serif;background:var(--muted);color:var(--text)}
+a{color:inherit}
